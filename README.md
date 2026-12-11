@@ -1,8 +1,8 @@
-# UA-M2D: Discrepancy-Anchored Physics-to-Data Virtual Sample Generation
+# UA-M2D: Physics-Guided Virtual Sample Generation with Output-Side Uncertainty Control
 
 Official code, curated four-material ultrafast laser micro-pocketing dataset, and figure/table reproduction package for:
 
-> **Discrepancy-Anchored Physics-to-Data Virtual Sample Generation: Uncertainty-Safe Process Modeling with Validation in Ultrafast Laser Micromachining**  
+> **Physics-Guided Virtual Sample Generation with Output-Side Uncertainty Control for Ultrafast Laser Micromachining**  
 > Ziwei Ren, Shijin Zhang, Ming Chen\*, Chuangrui Zheng  
 > *Submitted to Journal of Manufacturing Processes (JMP)*
 
@@ -115,7 +115,7 @@ If you find this framework or dataset useful, please cite:
 
 ```bibtex
 @article{ren2026uam2d,
-  title   = {Discrepancy-Anchored Physics-to-Data Virtual Sample Generation: Uncertainty-Safe Process Modeling with Validation in Ultrafast Laser Micromachining},
+  title   = {Physics-Guided Virtual Sample Generation with Output-Side Uncertainty Control for Ultrafast Laser Micromachining},
   author  = {Ren, Ziwei and Zhang, Shijin and Chen, Ming and Zheng, Chuangrui},
   journal = {Journal of Manufacturing Processes},
   year    = {2026},
