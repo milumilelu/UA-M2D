@@ -115,7 +115,9 @@ def save(fig, stem):
                        transform=fig.transFigure, facecolor="none", edgecolor="none")
     fig.add_artist(bounds)
     for suffix in ("pdf", "png"):
-        fig.savefig(HERE / f"{stem}.{suffix}", dpi=300, bbox_inches="tight", pad_inches=pad)
+        out_dir = REPO_ROOT / "results" / "figures"
+        out_dir.mkdir(parents=True, exist_ok=True)
+        fig.savefig(out_dir / f"{stem}.{suffix}", dpi=300, bbox_inches="tight", pad_inches=pad)
     plt.close(fig)
 
 
