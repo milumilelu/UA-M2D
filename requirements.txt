@@ -1,0 +1,8 @@
+numpy>=1.26,<3.0
+scipy>=1.11
+pandas>=2.1
+scikit-learn==1.6.1
+matplotlib>=3.8
+torch>=2.1
+tabpfn>=2.0
+threadpoolctl>=3.2

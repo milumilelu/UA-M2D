@@ -1,0 +1,14 @@
+method,mechanism,W,L,Tie,n_comparisons
+Feature-Aug (2D),2D,7,15,42,64
+GMM-VSG,pure_data_vsg,4,30,30,64
+MTD-VSG,pure_data_vsg,9,15,40,64
+Residual-Shifting (2D),2D,10,15,39,64
+TabDDPM,pure_data_vsg,9,23,32,64
+TabFlow,pure_data_vsg,10,21,33,64
+TabPFN-Gen,pure_data_vsg,5,23,36,64
+WGAN-GP,pure_data_vsg,9,32,23,64
+v3 Anchored (0D),0D,23,9,32,64
+v3 Anchored (2D),2D,25,6,33,64
+v3 Anchored (Auto-Mech),Auto-Mech,22,7,35,64
+v3 Raw (0D),0D,11,11,42,64
+v3 Raw (2D),2D,5,20,39,64
